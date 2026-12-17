@@ -1,0 +1,35 @@
+@host = http://localhost:5203
+
+GET {{host}}/config
+
+###
+
+GET {{host}}/health/live
+
+###
+
+GET {{host}}/health/ready
+
+###
+
+POST {{host}}/api/files
+Content-Type: multipart/form-data; boundary=boundary
+
+--boundary
+Content-Disposition: form-data; name="file"; filename="hello.txt"
+Content-Type: text/plain
+
+Hello from the files API
+--boundary--
+
+###
+
+GET {{host}}/api/files
+
+###
+
+GET {{host}}/api/files/hello.txt
+
+###
+
+DELETE {{host}}/api/files/hello.txt

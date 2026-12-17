@@ -1,0 +1,27 @@
+@host = http://localhost:5644
+
+POST {{host}}/jobs
+Content-Type: application/json
+
+{
+  "type": "report",
+  "payload": "monthly"
+}
+
+###
+
+GET {{host}}/jobs
+Accept: application/json
+
+###
+
+GET {{host}}/jobs/{{jobId}}
+Accept: application/json
+
+###
+
+GET {{host}}/health/live
+
+###
+
+GET {{host}}/health/ready

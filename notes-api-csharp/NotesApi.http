@@ -1,0 +1,43 @@
+@host = http://localhost:5202
+
+GET {{host}}/config
+
+###
+
+GET {{host}}/health/live
+
+###
+
+GET {{host}}/health/ready
+
+###
+
+POST {{host}}/api/notes
+Content-Type: application/json
+
+{
+  "title": "First note",
+  "content": "Hello from the notes API"
+}
+
+###
+
+GET {{host}}/api/notes?page=1&pageSize=10
+
+###
+
+GET {{host}}/api/notes/1
+
+###
+
+PUT {{host}}/api/notes/1
+Content-Type: application/json
+
+{
+  "title": "First note (edited)",
+  "content": "Updated content"
+}
+
+###
+
+DELETE {{host}}/api/notes/1

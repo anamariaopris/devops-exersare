@@ -1,0 +1,19 @@
+@host = http://localhost:5201
+
+GET {{host}}/hello
+
+###
+
+GET {{host}}/hello?name=Ana
+
+###
+
+GET {{host}}/config
+
+###
+
+GET {{host}}/health/live
+
+###
+
+GET {{host}}/health/ready

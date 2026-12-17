@@ -1,0 +1,27 @@
+@host = http://localhost:5204
+
+GET {{host}}/status
+
+###
+
+GET {{host}}/status/greeting
+
+###
+
+GET {{host}}/status/files
+
+###
+
+GET {{host}}/instances?times=10
+
+###
+
+GET {{host}}/config
+
+###
+
+GET {{host}}/health/live
+
+###
+
+GET {{host}}/health/ready

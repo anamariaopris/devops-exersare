@@ -1,0 +1,16 @@
+@host = http://localhost:5101
+@token = paste-token-from-login
+
+POST {{host}}/api/v1/auth/login
+Content-Type: application/json
+
+{ "email": "admin@notecloud.local", "password": "Admin123!" }
+
+###
+
+GET {{host}}/api/v1/notes
+Authorization: Bearer {{token}}
+
+###
+
+GET {{host}}/health/ready

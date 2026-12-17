@@ -1,0 +1,21 @@
+@host = http://localhost:5643
+
+GET {{host}}/api/external/cars
+Accept: application/json
+
+###
+
+GET {{host}}/api/external/cars/{{externalId}}
+Accept: application/json
+
+###
+
+POST {{host}}/api/external/cars/regenerate?count=50
+
+###
+
+GET {{host}}/health/live
+
+###
+
+GET {{host}}/health/ready
